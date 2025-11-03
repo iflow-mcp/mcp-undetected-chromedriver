@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp_mcp-undetected-chromedriver"
-version = "0.1.0"
+version = "0.1.1"
 description = "Add your description here"
 readme = "README.md"
 license = {text = "MIT"}
@@ -9,6 +9,7 @@ dependencies = [
     "mcp[cli]>=1.6.0",
     "undetected-chromedriver>=3.5.5",
     "webdriver-manager>=4.0.2",
+    "setuptools>=65.0.0",
 ]
 
 [build-system]
